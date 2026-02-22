@@ -1,13 +1,13 @@
 {{-- <x-app-layout>
     <x-slot name="header">
-        <h2 class="font-semibold text-xl text-gray-800 leading-tight">
+        <h2 class="text-xl font-semibold leading-tight text-gray-800">
             {{ __('Dashboard') }}
         </h2>
     </x-slot>
 
     <div class="py-12">
-        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
-            <div class="bg-white overflow-hidden shadow-sm sm:rounded-lg">
+        <div class="mx-auto max-w-7xl sm:px-6 lg:px-8">
+            <div class="overflow-hidden bg-white shadow-sm sm:rounded-lg">
                 <div class="p-6 text-gray-900">
                     {{ __("You're logged in!") }}
                 </div>
@@ -19,14 +19,14 @@
 @section('content')
     <div class="main-container">
         <div class="xs-pd-20-10 pd-ltr-20">
-            <div class="title pb-20">
-                <h2 class="h3 mb-0">Hospital Overview</h2>
+            <div class="pb-20 title">
+                <h2 class="mb-0 h3">Hospital Overview</h2>
             </div>
 
-            <div class="row pb-10">
-                <div class="col-xl-3 col-lg-3 col-md-6 mb-20">
+            <div class="pb-10 row">
+                <div class="mb-20 col-xl-3 col-lg-3 col-md-6">
                     <div class="card-box height-100-p widget-style3">
-                        <div class="d-flex flex-wrap">
+                        <div class="flex-wrap d-flex">
                             <div class="widget-data">
                                 <div class="weight-700 font-24 text-dark">75</div>
                                 <div class="font-14 text-secondary weight-500">
@@ -41,9 +41,9 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-xl-3 col-lg-3 col-md-6 mb-20">
+                <div class="mb-20 col-xl-3 col-lg-3 col-md-6">
                     <div class="card-box height-100-p widget-style3">
-                        <div class="d-flex flex-wrap">
+                        <div class="flex-wrap d-flex">
                             <div class="widget-data">
                                 <div class="weight-700 font-24 text-dark">124,551</div>
                                 <div class="font-14 text-secondary weight-500">
@@ -58,9 +58,9 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-xl-3 col-lg-3 col-md-6 mb-20">
+                <div class="mb-20 col-xl-3 col-lg-3 col-md-6">
                     <div class="card-box height-100-p widget-style3">
-                        <div class="d-flex flex-wrap">
+                        <div class="flex-wrap d-flex">
                             <div class="widget-data">
                                 <div class="weight-700 font-24 text-dark">400+</div>
                                 <div class="font-14 text-secondary weight-500">
@@ -75,9 +75,9 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-xl-3 col-lg-3 col-md-6 mb-20">
+                <div class="mb-20 col-xl-3 col-lg-3 col-md-6">
                     <div class="card-box height-100-p widget-style3">
-                        <div class="d-flex flex-wrap">
+                        <div class="flex-wrap d-flex">
                             <div class="widget-data">
                                 <div class="weight-700 font-24 text-dark">$50,000</div>
                                 <div class="font-14 text-secondary weight-500">Earning</div>
@@ -92,10 +92,10 @@
                 </div>
             </div>
 
-            <div class="row pb-10">
-                <div class="col-md-8 mb-20">
+            <div class="pb-10 row">
+                <div class="mb-20 col-md-8">
                     <div class="card-box height-100-p pd-20">
-                        <div class="d-flex flex-wrap justify-content-between align-items-center pb-0 pb-md-3">
+                        <div class="flex-wrap pb-0 d-flex justify-content-between align-items-center pb-md-3">
                             <div class="h5 mb-md-0">Hospital Activities</div>
                             <div class="form-group mb-md-0">
                                 <select class="form-control form-control-sm selectpicker">
@@ -109,14 +109,14 @@
                         <div id="activities-chart"></div>
                     </div>
                 </div>
-                <div class="col-md-4 mb-20">
-                    <div class="card-box min-height-200px pd-20 mb-20" data-bgcolor="#455a64">
-                        <div class="d-flex justify-content-between pb-20 text-white">
-                            <div class="icon h1 text-white">
+                <div class="mb-20 col-md-4">
+                    <div class="mb-20 card-box min-height-200px pd-20" data-bgcolor="#455a64">
+                        <div class="pb-20 text-white d-flex justify-content-between">
+                            <div class="text-white icon h1">
                                 <i class="fa fa-calendar" aria-hidden="true"></i>
                                 <!-- <i class="icon-copy fa fa-stethoscope" aria-hidden="true"></i> -->
                             </div>
-                            <div class="font-14 text-right">
+                            <div class="text-right font-14">
                                 <div><i class="icon-copy ion-arrow-up-c"></i> 2.69%</div>
                                 <div class="font-12">Since last month</div>
                             </div>
@@ -132,11 +132,11 @@
                         </div>
                     </div>
                     <div class="card-box min-height-200px pd-20" data-bgcolor="#265ed7">
-                        <div class="d-flex justify-content-between pb-20 text-white">
-                            <div class="icon h1 text-white">
+                        <div class="pb-20 text-white d-flex justify-content-between">
+                            <div class="text-white icon h1">
                                 <i class="fa fa-stethoscope" aria-hidden="true"></i>
                             </div>
-                            <div class="font-14 text-right">
+                            <div class="text-right font-14">
                                 <div><i class="icon-copy ion-arrow-down-c"></i> 3.69%</div>
                                 <div class="font-12">Since last month</div>
                             </div>
@@ -155,12 +155,12 @@
             </div>
 
             <div class="row">
-                <div class="col-lg-4 col-md-6 mb-20">
+                <div class="mb-20 col-lg-4 col-md-6">
                     <div class="card-box height-100-p pd-20 min-height-200px">
-                        <div class="d-flex justify-content-between pb-10">
-                            <div class="h5 mb-0">Top Doctors</div>
+                        <div class="pb-10 d-flex justify-content-between">
+                            <div class="mb-0 h5">Top Doctors</div>
                             <div class="dropdown">
-                                <a class="btn btn-link font-24 p-0 line-height-1 no-arrow dropdown-toggle"
+                                <a class="p-0 btn btn-link font-24 line-height-1 no-arrow dropdown-toggle"
                                     data-color="#1b3133" href="#" role="button" data-toggle="dropdown">
                                     <i class="dw dw-more"></i>
                                 </a>
@@ -174,8 +174,8 @@
                         <div class="user-list">
                             <ul>
                                 <li class="d-flex align-items-center justify-content-between">
-                                    <div class="name-avatar d-flex align-items-center pr-2">
-                                        <div class="avatar mr-2 flex-shrink-0">
+                                    <div class="pr-2 name-avatar d-flex align-items-center">
+                                        <div class="flex-shrink-0 mr-2 avatar">
                                             <img src="{{ asset('public/assets/vendors') }}/images/photo1.jpg"
                                                 class="border-radius-100 box-shadow" width="50" height="50" alt="" />
                                         </div>
@@ -188,13 +188,13 @@
                                             </div>
                                         </div>
                                     </div>
-                                    <div class="cta flex-shrink-0">
+                                    <div class="flex-shrink-0 cta">
                                         <a href="#" class="btn btn-sm btn-outline-primary">Schedule</a>
                                     </div>
                                 </li>
                                 <li class="d-flex align-items-center justify-content-between">
-                                    <div class="name-avatar d-flex align-items-center pr-2">
-                                        <div class="avatar mr-2 flex-shrink-0">
+                                    <div class="pr-2 name-avatar d-flex align-items-center">
+                                        <div class="flex-shrink-0 mr-2 avatar">
                                             <img src="{{ asset('public/assets/vendors') }}/images/photo2.jpg"
                                                 class="border-radius-100 box-shadow" width="50" height="50" alt="" />
                                         </div>
@@ -207,13 +207,13 @@
                                             </div>
                                         </div>
                                     </div>
-                                    <div class="cta flex-shrink-0">
+                                    <div class="flex-shrink-0 cta">
                                         <a href="#" class="btn btn-sm btn-outline-primary">Schedule</a>
                                     </div>
                                 </li>
                                 <li class="d-flex align-items-center justify-content-between">
-                                    <div class="name-avatar d-flex align-items-center pr-2">
-                                        <div class="avatar mr-2 flex-shrink-0">
+                                    <div class="pr-2 name-avatar d-flex align-items-center">
+                                        <div class="flex-shrink-0 mr-2 avatar">
                                             <img src="{{ asset('public/assets/vendors') }}/images/photo3.jpg"
                                                 class="border-radius-100 box-shadow" width="50" height="50" alt="" />
                                         </div>
@@ -226,13 +226,13 @@
                                             </div>
                                         </div>
                                     </div>
-                                    <div class="cta flex-shrink-0">
+                                    <div class="flex-shrink-0 cta">
                                         <a href="#" class="btn btn-sm btn-outline-primary">Schedule</a>
                                     </div>
                                 </li>
                                 <li class="d-flex align-items-center justify-content-between">
-                                    <div class="name-avatar d-flex align-items-center pr-2">
-                                        <div class="avatar mr-2 flex-shrink-0">
+                                    <div class="pr-2 name-avatar d-flex align-items-center">
+                                        <div class="flex-shrink-0 mr-2 avatar">
                                             <img src="{{ asset('public/assets/vendors') }}/images/photo4.jpg"
                                                 class="border-radius-100 box-shadow" width="50" height="50" alt="" />
                                         </div>
@@ -245,7 +245,7 @@
                                             </div>
                                         </div>
                                     </div>
-                                    <div class="cta flex-shrink-0">
+                                    <div class="flex-shrink-0 cta">
                                         <a href="#" class="btn btn-sm btn-outline-primary">Schedule</a>
                                     </div>
                                 </li>
@@ -253,12 +253,12 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-4 col-md-6 mb-20">
+                <div class="mb-20 col-lg-4 col-md-6">
                     <div class="card-box height-100-p pd-20 min-height-200px">
                         <div class="d-flex justify-content-between">
-                            <div class="h5 mb-0">Diseases Report</div>
+                            <div class="mb-0 h5">Diseases Report</div>
                             <div class="dropdown">
-                                <a class="btn btn-link font-24 p-0 line-height-1 no-arrow dropdown-toggle"
+                                <a class="p-0 btn btn-link font-24 line-height-1 no-arrow dropdown-toggle"
                                     data-color="#1b3133" href="#" role="button" data-toggle="dropdown">
                                     <i class="dw dw-more"></i>
                                 </a>
@@ -273,14 +273,14 @@
                         <div id="diseases-chart"></div>
                     </div>
                 </div>
-                <div class="col-lg-4 col-md-12 mb-20">
+                <div class="mb-20 col-lg-4 col-md-12">
                     <div class="card-box height-100-p pd-20 min-height-200px">
-                        <div class="max-width-300 mx-auto">
+                        <div class="mx-auto max-width-300">
                             <img src="{{ asset('public/assets/vendors') }}/images/upgrade.svg" alt="" />
                         </div>
                         <div class="text-center">
-                            <div class="h5 mb-1">Upgrade to Pro</div>
-                            <div class="font-14 weight-500 max-width-200 mx-auto pb-20" data-color="#a6a6a7">
+                            <div class="mb-1 h5">Upgrade to Pro</div>
+                            <div class="pb-20 mx-auto font-14 weight-500 max-width-200" data-color="#a6a6a7">
                                 You can enjoy all our features by upgrading to pro.
                             </div>
                             <a href="#" class="btn btn-primary btn-lg">Upgrade</a>
@@ -289,9 +289,9 @@
                 </div>
             </div>
 
-            <div class="card-box pb-10">
-                <div class="h5 pd-20 mb-0">Recent Patient</div>
-                <table class="data-table table nowrap">
+            <div class="pb-10 card-box">
+                <div class="mb-0 h5 pd-20">Recent Patient</div>
+                <table class="table data-table nowrap">
                     <thead>
                         <tr>
                             <th class="table-plus">Name</th>
@@ -307,9 +307,9 @@
                         <tr>
                             <td class="table-plus">
                                 <div class="name-avatar d-flex align-items-center">
-                                    <div class="avatar mr-2 flex-shrink-0">
+                                    <div class="flex-shrink-0 mr-2 avatar">
                                         <img src="{{ asset('public/assets/vendors') }}/images/photo4.jpg"
-                                            class="border-radius-100 shadow" width="40" height="40" alt="" />
+                                            class="shadow border-radius-100" width="40" height="40" alt="" />
                                     </div>
                                     <div class="txt">
                                         <div class="weight-600">Jennifer O. Oster</div>
@@ -333,9 +333,9 @@
                         <tr>
                             <td class="table-plus">
                                 <div class="name-avatar d-flex align-items-center">
-                                    <div class="avatar mr-2 flex-shrink-0">
+                                    <div class="flex-shrink-0 mr-2 avatar">
                                         <img src="{{ asset('public/assets/vendors') }}/images/photo5.jpg"
-                                            class="border-radius-100 shadow" width="40" height="40" alt="" />
+                                            class="shadow border-radius-100" width="40" height="40" alt="" />
                                     </div>
                                     <div class="txt">
                                         <div class="weight-600">Doris L. Larson</div>
@@ -359,9 +359,9 @@
                         <tr>
                             <td class="table-plus">
                                 <div class="name-avatar d-flex align-items-center">
-                                    <div class="avatar mr-2 flex-shrink-0">
+                                    <div class="flex-shrink-0 mr-2 avatar">
                                         <img src="{{ asset('public/assets/vendors') }}/images/photo6.jpg"
-                                            class="border-radius-100 shadow" width="40" height="40" alt="" />
+                                            class="shadow border-radius-100" width="40" height="40" alt="" />
                                     </div>
                                     <div class="txt">
                                         <div class="weight-600">Joseph Powell</div>
@@ -385,9 +385,9 @@
                         <tr>
                             <td class="table-plus">
                                 <div class="name-avatar d-flex align-items-center">
-                                    <div class="avatar mr-2 flex-shrink-0">
+                                    <div class="flex-shrink-0 mr-2 avatar">
                                         <img src="{{ asset('public/assets/vendors') }}/images/photo9.jpg"
-                                            class="border-radius-100 shadow" width="40" height="40" alt="" />
+                                            class="shadow border-radius-100" width="40" height="40" alt="" />
                                     </div>
                                     <div class="txt">
                                         <div class="weight-600">Jake Springer</div>
@@ -411,9 +411,9 @@
                         <tr>
                             <td class="table-plus">
                                 <div class="name-avatar d-flex align-items-center">
-                                    <div class="avatar mr-2 flex-shrink-0">
+                                    <div class="flex-shrink-0 mr-2 avatar">
                                         <img src="{{ asset('public/assets/vendors') }}/images/photo1.jpg"
-                                            class="border-radius-100 shadow" width="40" height="40" alt="" />
+                                            class="shadow border-radius-100" width="40" height="40" alt="" />
                                     </div>
                                     <div class="txt">
                                         <div class="weight-600">Paul Buckland</div>
@@ -437,9 +437,9 @@
                         <tr>
                             <td class="table-plus">
                                 <div class="name-avatar d-flex align-items-center">
-                                    <div class="avatar mr-2 flex-shrink-0">
+                                    <div class="flex-shrink-0 mr-2 avatar">
                                         <img src="{{ asset('public/assets/vendors') }}/images/photo2.jpg"
-                                            class="border-radius-100 shadow" width="40" height="40" alt="" />
+                                            class="shadow border-radius-100" width="40" height="40" alt="" />
                                     </div>
                                     <div class="txt">
                                         <div class="weight-600">Neil Arnold</div>
@@ -463,9 +463,9 @@
                         <tr>
                             <td class="table-plus">
                                 <div class="name-avatar d-flex align-items-center">
-                                    <div class="avatar mr-2 flex-shrink-0">
+                                    <div class="flex-shrink-0 mr-2 avatar">
                                         <img src="{{ asset('public/assets/vendors') }}/images/photo8.jpg"
-                                            class="border-radius-100 shadow" width="40" height="40" alt="" />
+                                            class="shadow border-radius-100" width="40" height="40" alt="" />
                                     </div>
                                     <div class="txt">
                                         <div class="weight-600">Christian Dyer</div>
@@ -489,9 +489,9 @@
                         <tr>
                             <td class="table-plus">
                                 <div class="name-avatar d-flex align-items-center">
-                                    <div class="avatar mr-2 flex-shrink-0">
+                                    <div class="flex-shrink-0 mr-2 avatar">
                                         <img src="{{ asset('public/assets/vendors') }}/images/photo1.jpg"
-                                            class="border-radius-100 shadow" width="40" height="40" alt="" />
+                                            class="shadow border-radius-100" width="40" height="40" alt="" />
                                     </div>
                                     <div class="txt">
                                         <div class="weight-600">Doris L. Larson</div>
@@ -516,13 +516,13 @@
                 </table>
             </div>
 
-            <div class="title pb-20 pt-20">
-                <h2 class="h3 mb-0">Quick Start</h2>
+            <div class="pt-20 pb-20 title">
+                <h2 class="mb-0 h3">Quick Start</h2>
             </div>
 
             <div class="row">
-                <div class="col-md-4 mb-20">
-                    <a href="#" class="card-box d-block mx-auto pd-20 text-secondary">
+                <div class="mb-20 col-md-4">
+                    <a href="#" class="mx-auto card-box d-block pd-20 text-secondary">
                         <div class="img pb-30">
                             <img src="{{ asset('public/assets/vendors') }}/images/medicine-bro.svg" alt="" />
                         </div>
@@ -534,8 +534,8 @@
                         </div>
                     </a>
                 </div>
-                <div class="col-md-4 mb-20">
-                    <a href="#" class="card-box d-block mx-auto pd-20 text-secondary">
+                <div class="mb-20 col-md-4">
+                    <a href="#" class="mx-auto card-box d-block pd-20 text-secondary">
                         <div class="img pb-30">
                             <img src="{{ asset('public/assets/vendors') }}/images/remedy-amico.svg" alt="" />
                         </div>
@@ -547,8 +547,8 @@
                         </div>
                     </a>
                 </div>
-                <div class="col-md-4 mb-20">
-                    <a href="#" class="card-box d-block mx-auto pd-20 text-secondary">
+                <div class="mb-20 col-md-4">
+                    <a href="#" class="mx-auto card-box d-block pd-20 text-secondary">
                         <div class="img pb-30">
                             <img src="{{ asset('public/assets/vendors') }}/images/paper-map-cuate.svg" alt="" />
                         </div>
@@ -562,7 +562,7 @@
                 </div>
             </div>
 
-            <div class="footer-wrap pd-20 mb-20 card-box">
+            <div class="mb-20 footer-wrap pd-20 card-box">
                 DeskApp - Bootstrap 4 Admin Template By
                 <a href="https://github.com/dropways" target="_blank">Ankit Hingarajiya</a>
             </div>

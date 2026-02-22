@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Customer\CustomerController;
 use App\Http\Controllers\Home\HomeController;
 use App\Http\Controllers\Product\CategoryController;
 use App\Http\Controllers\Product\ProductController;
@@ -15,6 +16,9 @@ Route::middleware('auth')->group(function () {
     // product
     Route::resource('product', ProductController::class)->names('product');
     Route::get('/product-getdata', [ProductController::class, 'getData'])->name('product.get-data');
+
+    // customer
+    Route::resource('customer', CustomerController::class)->names('customer');
 });
 
 Route::middleware('auth')->group(function () {

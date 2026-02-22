@@ -27,6 +27,14 @@
                         <li><a href="#">Print Barcode</a></li>
                     </ul>
                 </li>
+                <li class="dropdown">
+                    <a href="javascript:;" class="dropdown-toggle">
+                        <span class="micon bi bi-textarea-resize"></span><span class="mtext">Customers</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="{{ route('customer.index') }}">Customer</a></li>
+                    </ul>
+                </li>
                 <li>
                     <a href="calendar.html" class="dropdown-toggle no-arrow">
                         <span class="micon bi bi-calendar4-week"></span><span class="mtext">Calendar</span>
